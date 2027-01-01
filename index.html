@@ -515,7 +515,7 @@
         token: TOKEN,
         builder: resolveBuilder(),
         loggedAt: now.toISOString(),
-        allocDate: stamp,
+        allocDate: now.toLocaleDateString("en-CA",{timeZone:"Australia/Sydney"}),   // YYYY-MM-DD, so the sheet never guesses the year
         income: lastAlloc.income,
         realRev: lastAlloc.realRev,
         totalMoved: lastAlloc.totalMoved,
